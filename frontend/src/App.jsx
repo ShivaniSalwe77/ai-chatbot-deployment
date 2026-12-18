@@ -669,7 +669,8 @@ import {
   User,
 } from "lucide-react";
 
-const API_URL = "https://ai-chatbot-backend.vercel.app/chat";
+//const API_URL = "https://ai-chatbot-backend.vercel.app/chat";
+const API_URL = "https://ai-chatbot-deployment-ddhf.vercel.app/chat";
 
 
 const STORAGE_KEY = "gemini_chat_conversations";
