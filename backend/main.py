@@ -35,7 +35,9 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-         "https://ai-chatbot-deployment.vercel.app"
+         "https://ai-chatbot-deployment.vercel.app",
+           "https://ai-chatbot-deployment-c5osuop4b-shivanisalwe77s-projects.vercel.app",
+         
     ],
     allow_credentials=True,
     allow_methods=["*"],
