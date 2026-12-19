@@ -30,12 +30,12 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
+        "https://ai-chatbot-deployment.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 # Request models
 class Message(BaseModel):
     role: Literal["user", "assistant"]
